@@ -1,21 +1,17 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8" />
-    <title>ch11-1.php</title>
-</head>
-<body>
 <?php
+require("about_me.php");
+echo "w13-EX02" . "<br/>";
+
 // 建立MySQL資料庫連線
-$link = mysqli_connect("localhost", "root", "", "myschool_C11318105")
+$link = mysqli_connect("localhost", "root", "", "myschool")
     or die("無法開啟MySQL資料庫連接！<br/>");
 
-echo "資料庫myschool_C113181105開啟成功！<br/>";
+echo "資料庫myschool開啟成功！<br/>";
 
-$sql = "SELECT * FROM student";  // 指定SQL查詢字串
+$sql = "SELECT * FROM students";  // 指定SQL查詢字串
 
-echo "SQL查詢字串：$sql <br/>";
+echo "SQL查詢字串:$sql <br/>";
 
 // 送出查詢的SQL指令
 if ( $result = mysqli_query($link, $sql) ) {
@@ -29,6 +25,4 @@ if ( $result = mysqli_query($link, $sql) ) {
 }
 
 mysqli_close($link);  // 關閉資料庫連接
-?>
-</body>
-</html>
+
