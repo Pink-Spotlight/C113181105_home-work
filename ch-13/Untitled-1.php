@@ -1,5 +1,7 @@
 <?php
-
+require("about_me.php");
+echo "W16 EX01<br/>";
+echo "<HR>";
 class BookView
 {
     var $id;
