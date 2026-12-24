@@ -1,5 +1,7 @@
 <?php
-
+require("about_me.php");
+echo "W16 EX01<br/>";
+echo "<HR>";
 class BookView
 {
     var $id;
@@ -23,6 +25,7 @@ class BookView
         echo "W16 EX01<br/>";
         echo "<HR>";
     }
+
     function header()
     {  // HTML 網頁開頭
         $this->page = "<html><head><title>";
